@@ -50,9 +50,9 @@ Live probability experiments for the classroom. Students submit trials from thei
 
 ### Open to
 
-Internships, working student positions and junior roles in **Spain, Portugal, Germany (Munich / Bavaria), Switzerland, Czechia, Poland and the Nordics**. Open to relocation.
+Internships, working student positions and junior roles in **whole Europe**. Open to relocation.
 
-**Languages:** Spanish (native) · English (C1) · German (A2, but working to improve)
+**Languages:** Spanish (native) · English (C1) · German (A2, currently learning)
 
 ### Contact
 

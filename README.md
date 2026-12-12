@@ -28,7 +28,7 @@
 
 
   <!-- SEPARADOR 1 (alternativas: line_eyes.gif, line_stars.gif, line_paint.gif, line_swim.gif) -->
-  <img src="assets/line_stars.gif" width="100%" height="14" alt="Divider" />
+  <img src="assets/line_stars.gif" width="100%" height="28" alt="Divider" />
 
 </div>
 
@@ -54,7 +54,7 @@ Live probability experiments for the classroom. Students submit trials from thei
 
 <div align="center">
   <!-- SEPARADOR 2 -->
-  <img src="assets/line_paint.gif" width="100%" height="14" alt="Divider" />
+  <img src="assets/line_paint.gif" width="100%" height="26" alt="Divider" />
 </div>
 
 ### Stack
@@ -81,7 +81,6 @@ Internships, working student positions and junior roles in **whole Europe**. Ope
   <img src="assets/linux.gif" width="88" height="32" alt="Linux" />
   <img src="assets/notepad.gif" width="88" height="32" alt="Notepad" />
   <img src="assets/maclogo.gif" width="60" height="32" alt="Think Different" />
-  <img src="assets/guestbook.gif" width="50" height="60" alt="guest" />
   <img src="assets/duke_beer_clean.png" width="50" height="60" alt="Duke" />
   <br /><br />
   <img src="assets/merrych.gif" width="240" height="120" alt="MerryCH" />

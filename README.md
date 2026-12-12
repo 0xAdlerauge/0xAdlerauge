@@ -20,7 +20,7 @@
   <img src="assets/adlerauge_ice.png" alt="0xAdlerauge" width="380" />
   <br />
   <img src="assets/ghostface_lengua.gif" alt="Ghostface" width="70" />
-  <img src="assets/duke_beer.png" alt="Java Duke" width="70" />
+  <img src="assets/duke_beer_clean.png" alt="Java Duke" width="70" />
 
 # 0xAdlerauge
 

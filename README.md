@@ -38,7 +38,7 @@ Computer engineering student focused on backend development and data-driven appl
 
 <div align="center">
   <!-- BANNER INTERMEDIO (alternativas: assets/el_barto.gif, assets/moe.gif, assets/stupid_humans.gif) -->
-  <img src="assets/moe.gif" width="420" alt="Moe" />
+  <img src="assets/moe.gif" width="100" alt="Moe" />
 </div>
 
 ### Projects
@@ -83,5 +83,5 @@ Internships, working student positions and junior roles in **whole Europe**. Ope
   <img src="assets/thinkdifferent.gif" width="88" height="32" alt="Think Different" />
   <img src="assets/yourock.gif" width="88" height="32" alt="You Rock" />
   <br /><br />
-  <img src="assets/merrych.gif" width="480" height="46" alt="MerryCH" />
+  <img src="assets/merrych.gif" width="240" height="120" alt="MerryCH" />
 </div>

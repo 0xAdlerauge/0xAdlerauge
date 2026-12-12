@@ -24,7 +24,7 @@
 
 # 0xAdlerauge
 
-<img src="assets/computer.gif" width="22" alt="Computer" /> **Computer Engineering student**
+<img src="assets/computer.gif" width="38" alt="Computer" /> **Computer Engineering student**
 Backend, data and tooling. Java · Python · SQL
 
   <!-- SEPARADOR 1 (alternativas: line_eyes.gif, line_stars.gif, line_paint.gif, line_swim.gif) -->
@@ -73,7 +73,7 @@ Internships, working student positions and junior roles in **whole Europe**. Ope
 
 ### Contact
 
-<img src="assets/email.gif" width="32" alt="Email" /> [Email](mailto:adlerauge11@proton.me)
+<img src="assets/email.gif" width="56" alt="Email" /> [Email](mailto:adlerauge11@proton.me)
 
 <div align="center">
   <!-- BOTONES RETRO 88x31 Y PIE (alternativas: maclogo.gif, windows_flag.gif, guestbook.gif, merrych.gif) -->

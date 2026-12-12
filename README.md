@@ -77,10 +77,7 @@ Internships, working student positions and junior roles in **whole Europe**. Ope
 
 <div align="center">
   <!-- BOTONES RETRO 88x31 Y PIE (alternativas: maclogo.gif, windows_flag.gif, guestbook.gif, merrych.gif) -->
-  <img src="assets/windows_flag.gif" height="32" alt="Counter" />
-  <img src="assets/linux.gif" width="88" height="32" alt="Linux" />
-  <img src="assets/notepad.gif" width="88" height="32" alt="Notepad" />
-  <img src="assets/maclogo.gif" width="60" height="32" alt="Think Different" />
+  <img src="assets/notepad.gif" width="116" height="58" alt="Notepad" />
   <img src="assets/duke_beer_clean.png" width="50" height="60" alt="Duke" />
   <br /><br />
   <img src="assets/merrych.gif" width="240" height="120" alt="MerryCH" />

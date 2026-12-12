@@ -19,7 +19,7 @@
   <!-- BANNER Y MASCOTAS (alternativas: assets/eagleeye.gif, assets/gargoyle.gif, assets/bocatahomer.gif) -->
   <img src="assets/adlerauge_ice.png" alt="0xAdlerauge" width="380" />
   <br />
-  <img src="assets/ghostface_lengua.gif" alt="Ghostface" width="70" />
+  <img src="assets/gargoyle.gif" alt="Garg" width="70" />
   <img src="assets/eagleeye.gif" alt="eagle" width="70" />
 
 # 0xAdlerauge
@@ -28,7 +28,7 @@
 
 
   <!-- SEPARADOR 1 (alternativas: line_eyes.gif, line_stars.gif, line_paint.gif, line_swim.gif) -->
-  <img src="assets/line_swim.gif" width="100%" height="14" alt="Divider" />
+  <img src="assets/line_stars.gif" width="100%" height="14" alt="Divider" />
 
 </div>
 
@@ -80,9 +80,9 @@ Internships, working student positions and junior roles in **whole Europe**. Ope
   <img src="assets/windows_flag.gif" height="32" alt="Counter" />
   <img src="assets/linux.gif" width="88" height="32" alt="Linux" />
   <img src="assets/notepad.gif" width="88" height="32" alt="Notepad" />
-  <img src="assets/maclogo.gif" width="88" height="32" alt="Think Different" />
-  <img src="assets/guestbook.gif" width="88" height="32" alt="guest" />
-  <img src="assets/duke_beer_clean.png" width="88" height="32" alt="Duke" />
+  <img src="assets/maclogo.gif" width="60" height="32" alt="Think Different" />
+  <img src="assets/guestbook.gif" width="50" height="60" alt="guest" />
+  <img src="assets/duke_beer_clean.png" width="50" height="60" alt="Duke" />
   <br /><br />
   <img src="assets/merrych.gif" width="240" height="120" alt="MerryCH" />
 </div>

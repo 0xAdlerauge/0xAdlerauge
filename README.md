@@ -1,22 +1,5 @@
-<div align="center">
 
-```
-  ⠀⠀⠀⠀⣴⣿⣿⣿⣷⣄⠀⠀⠀⠀
-  ⠀⠀⢀⣼⣿⣿⣿⣿⣿⣿⣇⠀⠀⠀
-  ⠀⢠⣿⡿⠙⠁⠀⣿⡿⠛⣿⣧⠀⠀
-  ⢰⡟⠁⠀⠀⢀⣼⣿⡇⠀⠸⣿⡆⠀
-  ⢨⣷⣦⣤⢶⣫⣾⣿⡇⠀⠀⠹⣷⠀
-⠀  ⠙⣿⣾⣋⣁⠀⢻⣿⣤⣀⣀⣽⡇
-⠀  ⠀⣿⣿⠿⠿⣿⣿⣿⣝⡿⠿⠟⠁
-⠀  ⠀⡟⠀⠀⠀⠀⢻⣿⣿⡟⠁⠀⠀
-⠀  ⠀⡇⠀⠀⠀⠀⣼⣿⡿⠀⠀⠀⠀
-⠀⠀⡇⠀⠀⠀⣰⠟⠋⠀⠀⠀⠀⠀
-⠀⠀⡇⠀⠀⢰⠃⠀⠀⠀⠀⠀⠀⠀
-⠀⢸⠀⠀⢠⠃⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠨⣀⡠⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀
-```
-
-  <!-- BANNER Y MASCOTAS (alternativas: assets/eagleeye.gif, assets/gargoyle.gif, assets/bocatahomer.gif) -->
+ <!-- BANNER Y MASCOTAS (alternativas: assets/eagleeye.gif, assets/gargoyle.gif, assets/bocatahomer.gif) -->
   <img src="assets/adlerauge_ice.png" alt="0xAdlerauge" width="380" />
   <br />
   <img src="assets/gargoylee.gif" alt="Garg" width="102" />

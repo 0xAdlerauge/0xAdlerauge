@@ -20,7 +20,7 @@
   <img src="assets/adlerauge_ice.png" alt="0xAdlerauge" width="380" />
   <br />
   <img src="assets/gargoylee.gif" alt="Garg" width="102" />
-  <img src="assets/eagle.gif" alt="eagle" width="82" height="150" />
+  <img src="assets/eagle.gif" alt="eagle" width="100" height="150" />
 
 # 0xAdlerauge
 

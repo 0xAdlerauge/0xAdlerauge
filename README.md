@@ -1,17 +1,19 @@
+<div align="center">
 
- <!-- BANNER Y MASCOTAS (alternativas: assets/eagleeye.gif, assets/gargoyle.gif, assets/bocatahomer.gif) -->
-  <img src="assets/adlerauge_ice.png" alt="0xAdlerauge" width="380" />
-  <br />
-  <img src="assets/gargoylee.gif" alt="Garg" width="102" />
-  <img src="assets/eagle.gif" alt="eagle" width="100" height="150" />
+<!-- BANNER Y MASCOTAS (alternativas: assets/eagleeye.gif, assets/gargoyle.gif, assets/bocatahomer.gif) -->
+<img src="assets/adlerauge_ice.png" alt="0xAdlerauge" width="380" />
+<br />
+<img src="assets/gargoylee.gif" alt="Garg" width="102" />
+<img src="assets/eagle.gif" alt="eagle" width="100" height="150" />
 
-# 0xAdlerauge
+<h1>0xAdlerauge</h1>
 
-<img src="assets/computer.gif" width="50" alt="Computer" /> **Computer Engineering student**
+<img src="assets/computer.gif" width="50" alt="Computer" /> <b>Computer Engineering student</b>
 
+<br /><br />
 
-  <!-- SEPARADOR 1 (alternativas: line_eyes.gif, line_stars.gif, line_paint.gif, line_swim.gif) -->
-  <img src="assets/line_stars.gif" width="100%" height="24" alt="Divider" />
+<!-- SEPARADOR 1 (alternativas: line_eyes.gif, line_stars.gif, line_paint.gif, line_swim.gif) -->
+<img src="assets/line_stars.gif" width="100%" height="24" alt="Divider" />
 
 </div>
 
@@ -20,24 +22,31 @@
 Computer engineering student focused on backend development and data-driven applications. I like building things that parse messy real-world data and turn it into something usable.
 
 <div align="center">
-  <!-- BANNER INTERMEDIO (alternativas: assets/el_barto.gif, assets/moe.gif, assets/stupid_humans.gif) -->
-  <img src="assets/moe.gif" width="100" alt="Moe" />
+
+<!-- BANNER INTERMEDIO (alternativas: assets/el_barto.gif, assets/moe.gif, assets/stupid_humans.gif) -->
+<img src="assets/moe.gif" width="100" alt="Moe" />
+
 </div>
 
 ### Projects
 
 <img src="assets/vote.gif" width="32" alt="Vote" /> **[election-night-replay](https://github.com/0xAdlerauge/election-night-replay)** · Java
+<br />
 Interactive replay of the 2023 Spanish general election night. Fixed-width `.DAT` parser, exact D'Hondt seat allocation, PostgreSQL with Flyway migrations, rural-to-urban simulation.
 
 <img src="assets/floppy.gif" width="32" alt="Floppy" /> **[Video-Downloader-Tool](https://github.com/0xAdlerauge/Video-Downloader-Tool)** · Python
+<br />
 Command-line tool for downloading videos and extracting audio, built on yt-dlp.
 
 <img src="assets/stats.gif" width="32" alt="Stats" /> **[STOCHASTIK LIVE](https://github.com/0xAdlerauge/stochastik-live)** · Java *(live — [demo](https://stochastik-live.onrender.com))*
+<br />
 Live probability experiments for the classroom. Students submit trials from their phones and the projector updates in real time (WebSockets, concurrent sessions).
 
 <div align="center">
-  <!-- SEPARADOR 2 -->
-  <img src="assets/line_stars.gif" width="100%" height="24" alt="Divider" />
+
+<!-- SEPARADOR 2 -->
+<img src="assets/line_stars.gif" width="100%" height="24" alt="Divider" />
+
 </div>
 
 ### Stack
@@ -59,9 +68,11 @@ Internships, working student positions and junior roles in **whole Europe**. Ope
 <img src="assets/email.gif" width="70" alt="Email" /> [Email](mailto:adlerauge11@proton.me)
 
 <div align="center">
-  <!-- BOTONES RETRO 88x31 Y PIE (alternativas: maclogo.gif, windows_flag.gif, guestbook.gif, merrych.gif) -->
-  <img src="assets/notepad.gif" width="116" height="58" alt="Notepad" />
-  <img src="assets/duke_beer_clean.png" width="50" height="60" alt="Duke" />
-  <br /><br />
-  <img src="assets/merrych.gif" width="240" height="120" alt="MerryCH" />
+
+<!-- BOTONES RETRO 88x31 Y PIE (alternativas: maclogo.gif, windows_flag.gif, guestbook.gif, merrych.gif) -->
+<img src="assets/notepad.gif" width="116" height="58" alt="Notepad" />
+<img src="assets/duke_beer_clean.png" width="50" height="60" alt="Duke" />
+<br /><br />
+<img src="assets/merrych.gif" width="240" height="120" alt="MerryCH" />
+
 </div>

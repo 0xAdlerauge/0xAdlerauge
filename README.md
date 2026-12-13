@@ -28,7 +28,7 @@
 
 
   <!-- SEPARADOR 1 (alternativas: line_eyes.gif, line_stars.gif, line_paint.gif, line_swim.gif) -->
-  <img src="assets/line_stars.gif" width="100%" height="28" alt="Divider" />
+  <img src="assets/line_stars.gif" width="100%" height="24" alt="Divider" />
 
 </div>
 
@@ -54,7 +54,7 @@ Live probability experiments for the classroom. Students submit trials from thei
 
 <div align="center">
   <!-- SEPARADOR 2 -->
-  <img src="assets/line_stars.gif" width="100%" height="26" alt="Divider" />
+  <img src="assets/line_stars.gif" width="100%" height="24" alt="Divider" />
 </div>
 
 ### Stack

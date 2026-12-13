@@ -54,7 +54,7 @@ Live probability experiments for the classroom. Students submit trials from thei
 
 <div align="center">
   <!-- SEPARADOR 2 -->
-  <img src="assets/line_paint.gif" width="100%" height="26" alt="Divider" />
+  <img src="assets/line_stars.gif" width="100%" height="26" alt="Divider" />
 </div>
 
 ### Stack

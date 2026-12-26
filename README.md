@@ -6,7 +6,6 @@
 <img src="assets/gargoylee.gif" alt="Garg" width="102" />
 <img src="assets/eagle.gif" alt="eagle" width="100" height="150" />
 
-<h1>0xAdlerauge</h1>
 
 <img src="assets/computer.gif" width="50" alt="Computer" /> <b>Computer Engineering student</b>
 
